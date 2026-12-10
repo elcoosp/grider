@@ -6,7 +6,6 @@ rust-version = "1.89"
 description = "A high-performance library for extracting, analyzing, and manipulating row and column grids from images."
 license = "MIT"
 repository = "https://github.com/elcoosp/grider"
-homepage = "https://github.com/elcoosp/grider"
 documentation = "https://grider-docs.vercel.app"
 readme = "README.md"
 keywords = ["grid", "layout", "ui", "gui", "tui"]
@@ -17,19 +16,19 @@ exclude = [".github", "benches", "docs", "renovate.json"]
 image = "0.25.10"
 imageproc = "0.27.0"
 rayon = "1.12.0"
-smallvec = { version = "1.16.4", features = ["serde"] }
+smallvec = { version = "1.16.6", features = ["serde"] }
 thiserror = "2.0.21"
 tracing = "0.1.44"
-anyhow = "1.0.104"
-clap = { version = "4.6.7", features = ["derive"] }
-serde = { version = "1.0.229", features = ["derive"], optional = true }
-serde_json = { version = "1.0.154", optional = true }
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+serde = { version = "1.0.230", features = ["derive"], optional = true }
+serde_json = { version = "1.0.157", optional = true }
 tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
 
 [dev-dependencies]
 insta = { version = "1.49.0", features = ["yaml", "redactions"] }
 proptest = "1.12.0"
-rand = "0.10.3"
+rand = "0.10.5"
 test-case = "3.4.1"
 pretty_assertions = "1.4.1"
 criterion = "0.8.2"

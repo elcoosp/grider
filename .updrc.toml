@@ -1,0 +1,7 @@
+# upd (https://github.com/rvben/upd) - run: upd --max-bump major --apply .
+# typescript is pinned to ^6.0.3 in grider-docs/package.json: the latest
+# @astrojs/check (0.9.12, peer typescript ^5 || ^6) refuses TypeScript 7 at
+# runtime, which breaks `pnpm run typecheck` (`astro check`). Revisit when
+# @astrojs/check supports TS 7 (or after migrating to
+# @astrojs/ts-content-mapper + TypeScript 7.1+).
+ignore = ["typescript"]
