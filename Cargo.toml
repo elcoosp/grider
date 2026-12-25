@@ -16,7 +16,7 @@ exclude = [".github", "benches", "docs", "renovate.json"]
 image = "0.25.10"
 imageproc = "0.27.0"
 rayon = "1.12.0"
-smallvec = { version = "1.16.6", features = ["serde"] }
+smallvec = { version = "2.0.0", features = ["serde"] }
 thiserror = "2.0.21"
 tracing = "0.1.44"
 anyhow = "1.0.105"
