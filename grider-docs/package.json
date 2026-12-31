@@ -6,7 +6,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "typecheck": "astro check --minimumFails error",
+    "typecheck": "tsc --noEmit --runExternalCode",
     "lint": "docs-toolkit-lint",
     "qa:components": "docs-toolkit-qa-components",
     "qa": "docs-toolkit-qa-screenshots",
@@ -17,11 +17,11 @@
   "dependencies": {
     "@astrojs/starlight": "^0.43.4",
     "@elcoosp/docs-toolkit": "^1.8.0",
-    "astro": "^7.5.3"
+    "astro": "^7.5.5"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.12",
+    "@astrojs/ts-content-mapper": "^0.2.1",
     "playwright": "^1.66.1",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   }
 }

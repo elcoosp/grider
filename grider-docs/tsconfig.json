@@ -1,5 +1,21 @@
 {
   "extends": "@elcoosp/docs-toolkit/tsconfig.base.json",
-  "include": [".astro/types.d.ts", "src/**/*", "astro.config.mjs", "ec.config.mjs"],
-  "exclude": ["dist", "node_modules"]
+  "include": [
+    ".astro/types.d.ts",
+    "src/**/*",
+    "astro.config.mjs",
+    "ec.config.mjs"
+  ],
+  "exclude": [
+    "dist",
+    "node_modules"
+  ],
+  "contentMappers": [
+    {
+      "package": "@astrojs/ts-content-mapper",
+      "extensions": [
+        ".astro"
+      ]
+    }
+  ]
 }

@@ -6,7 +6,7 @@
 //!    (parallel across lines when enabled),
 //! 2. **run-length encode** the flags into [`LineInfo`] runs,
 //! 3. **merge** runs that are smaller than a ratio of the average run size,
-//! 4. project the runs into [`Row`]s or [`Column`]s via [`LineTrait`].
+//! 4. project the runs into [`Row`](crate::Row)s or [`Column`](crate::Column)s via [`LineTrait`].
 //!
 //! Steps 2–4 are pure functions over plain data, which keeps them trivial to
 //! test and reason about; only the scan step touches the image.
@@ -443,7 +443,7 @@ fn merge_threshold_for(average_size: u32, ratio: f32) -> u32 {
 pub const DEFAULT_SMALLVEC_SIZE: usize = 32;
 
 /// Type alias for `SmallVec` with an optimized stack-allocated buffer size.
-pub type SmallVecLine<T> = SmallVec<[T; DEFAULT_SMALLVEC_SIZE]>;
+pub type SmallVecLine<T> = SmallVec<T, DEFAULT_SMALLVEC_SIZE>;
 
 /// Minimum block size accepted by the pipeline (re-exported for convenience).
 pub const MIN_BLOCK_SIZE: u32 = MIN_THRESHOLD_BLOCK_SIZE;

@@ -1,9 +1,9 @@
 //! Drawing grids, cells, and grid lines on images.
 //!
 //! The main components of this module are:
-//! - [`GridDrawingConfig`](crate::drawing::GridDrawingConfig): configuration
+//! - [`GridDrawingConfig`] — configuration
 //!   for customizing the appearance of grids, cells, and grid lines.
-//! - [`Drawable`](crate::drawing::Drawable): a trait implemented by types that
+//! - [`Drawable`] — a trait implemented by types that
 //!   can be drawn on an image, such as [`Cell`], [`Row`], [`Column`] and
 //!   [`Grid`].
 //!

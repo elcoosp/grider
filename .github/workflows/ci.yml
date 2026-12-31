@@ -78,16 +78,16 @@ jobs:
 
 
   msrv:
-    name: MSRV (1.89)
+    name: MSRV (1.101)
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
 
-      - name: Install Rust 1.89
+      - name: Install Rust 1.101
         uses: dtolnay/rust-toolchain@stable
         with:
-          toolchain: "1.100"
+          toolchain: "1.101"
 
       - name: Cache cargo
         uses: Swatinem/rust-cache@v2
