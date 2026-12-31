@@ -17,7 +17,7 @@
   "dependencies": {
     "@astrojs/starlight": "^0.43.4",
     "@elcoosp/docs-toolkit": "^1.8.0",
-    "astro": "^7.5.5"
+    "astro": "^7.5.8"
   },
   "devDependencies": {
     "@astrojs/ts-content-mapper": "^0.2.1",
